@@ -45,7 +45,7 @@ on 27 November in at least one of those zones.
 |---|-------|----------------|--------------|
 | 1 | NZ final count | Due 14:00 NZDT 27 Nov (01:00 UTC) | New Zealand, 27 Nov itself |
 | 2 | Bangladesh shutdown | Stoppage runs 27–28 Nov; torch processions 27 Nov | Bangladesh, 27 Nov itself |
-| 3 | Zelenskyy grid warning | AP wire 10:50 EST 26 Nov (20:50 UTC) | 03:50 WIB, 27 Nov |
+| 3 | Zelenskyy grid warning | AP wire 10:50 EST 26 Nov (15:50 UTC) | 04:50 NZDT, 27 Nov |
 | 4 | Depardieu trial order | Paris court ruling, published 17:36 UTC 26 Nov | 00:36 WIB, 27 Nov |
 | 5 | Thanksgiving storm | Outages peak Thu evening ET 26 Nov (900,000) | Fri morning WIB, 27 Nov |
 | 6 | Rodgers clears waivers | Waiver deadline 16:00 ET 26 Nov (21:00 UTC) | 04:00 WIB, 27 Nov |
